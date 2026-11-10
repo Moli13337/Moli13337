@@ -16,6 +16,7 @@ All my published works are permanently free of charge. Unless there is a "DMCA" 
 - [雀姬麻将 Sparrowhime](https://github.com/Moli13337/sparrowhime-3.82)
 - [悠久之树 Eternaltree](https://github.com/Moli13337/Eternaltree-4.17)
 - [末日战姬](https://github.com/Moli13337/mrzj-2.1.2.330)
+- [吉星派对 AstralParty](https://github.com/Moli13337/AstralParty)
 
 ### Public Hacked Client
 
