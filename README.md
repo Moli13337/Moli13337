@@ -22,7 +22,7 @@ All my published works are permanently free of charge. Unless there is a "DMCA" 
 ### Public Hacked Client
 
 - [Epsilon](https://github.com/NekoyaHouse/Epsilon)
-- [MZC (shit)](https://github.com/Moli13337/MZC-Client)
+- [MZC](https://github.com/Moli13337/MZC-Client)
 
 ### Other
 
